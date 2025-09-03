@@ -1,13 +1,14 @@
 /* Global Reset and Custom Properties */
 :root {
-  --primary: #3b82f6;
-  --secondary: #06b6d4;
-  --dark: #0f172a;
-  --darker: #1e293b;
-  --light: #f8fafc;
-  --accent: #f59e0b;
-  --text: #e2e8f0;
-  --text-dark: #334155;
+  /* Light Theme */
+  --primary: #2563eb; /* blue */
+  --secondary: #6366f1; /* indigo */
+  --dark: #f3f4f6; /* page background */
+  --darker: #ffffff; /* card/nav background */
+  --light: #ffffff; /* white */
+  --accent: #f59e0b; /* amber */
+  --text: #111827; /* gray-900 */
+  --text-dark: #374151; /* gray-700 */
 
   --transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
   --shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.3);
@@ -43,12 +44,12 @@ nav {
   justify-content: space-between;
   align-items: center;
   padding: var(--space-md) 5%;
-  background: rgba(15, 23, 42, 0.9);
+  background: rgba(255, 255, 255, 0.85);
   backdrop-filter: blur(10px);
   position: sticky;
   top: 0;
   z-index: 1000;
-  border-bottom: 1px solid rgba(59, 130, 246, 0.2);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
   transition: var(--transition);
 }
 
@@ -103,7 +104,7 @@ nav ul li a:hover::after {
 header {
   text-align: center;
   padding: 120px 5% 60px;
-  background: linear-gradient(135deg, var(--dark) 0%, var(--darker) 100%);
+  background: linear-gradient(135deg, #ffffff 0%, #f3f4f6 100%);
   animation: fadeIn 2s ease;
 }
 
@@ -164,7 +165,7 @@ h2::after {
 
 .skills-list span {
   background: var(--primary);
-  color: white;
+  color: #ffffff;
   padding: 8px 15px;
   border-radius: 20px;
   animation: pop 0.8s ease-in-out infinite alternate;
@@ -172,7 +173,7 @@ h2::after {
 
 /* Education */
 .education-entry {
-  background: var(--darker);
+  background: #ffffff;
   padding: var(--space-md);
   border-radius: var(--border-radius-sm);
   box-shadow: var(--shadow);
@@ -193,7 +194,7 @@ h2::after {
 /* Projects */
 .project {
   margin-bottom: var(--space-lg);
-  background: var(--darker);
+  background: #ffffff;
   padding: var(--space-md);
   border-radius: var(--border-radius-sm);
   box-shadow: var(--shadow);
@@ -241,7 +242,7 @@ h2::after {
 footer {
   text-align: center;
   padding: var(--space-xl) 0;
-  background: linear-gradient(to right, var(--darker), #0f0c29);
+  background: linear-gradient(to right, #ffffff, #f3f4f6);
   color: var(--text);
   font-size: 1rem;
 }

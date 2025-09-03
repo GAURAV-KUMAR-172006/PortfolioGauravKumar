@@ -1,14 +1,14 @@
 /* Modern Global Reset with Custom Properties */
 :root {
-    /* Color Palette - Modern Blue Theme */
-    --primary: #3b82f6;
-    --secondary: #06b6d4;
-    --dark: #0f172a;
-    --darker: #1e293b;
-    --light: #f8fafc;
-    --accent: #f59e0b;
-    --text: #e2e8f0;
-    --text-dark: #334155;
+    /* Color Palette - Light Theme */
+    --primary: #2563eb; /* blue */
+    --secondary: #6366f1; /* indigo */
+    --dark: #f3f4f6; /* page background */
+    --darker: #ffffff; /* container background */
+    --light: #ffffff; /* pure white */
+    --accent: #f59e0b; /* amber */
+    --text: #111827; /* gray-900 */
+    --text-dark: #374151; /* gray-700 */
     
     /* Design Tokens */
     --transition: all 0.4s cubic-bezier(0.645, 0.045, 0.355, 1);
@@ -95,16 +95,16 @@
     width: 100%;
     padding: var(--space-md) 5%;
     z-index: 1000;
-    background: rgba(15, 23, 42, 0.9);
+    background: rgba(255, 255, 255, 0.85);
     backdrop-filter: blur(10px);
     -webkit-backdrop-filter: blur(10px);
-    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
     transition: var(--transition);
   }
   
   nav.scrolled {
     padding: var(--space-sm) 5%;
-    background: rgba(22, 33, 62, 0.95);
+    background: rgba(255, 255, 255, 0.95);
   }
   
   nav ul {
@@ -302,7 +302,7 @@
     background: linear-gradient(45deg, var(--primary), var(--accent));
     border: none;
     border-radius: 50px;
-    color: var(--dark);
+    color: #ffffff;
     font-weight: 600;
     font-size: 1rem;
     cursor: pointer;
@@ -351,7 +351,7 @@
   footer {
     text-align: center;
     padding: var(--space-xl) 0;
-    background: linear-gradient(to right, var(--darker), #0f0c29);
+    background: linear-gradient(to right, #ffffff, #f3f4f6);
     color: var(--text);
     font-size: 1rem;
     margin-top: var(--space-xl);
